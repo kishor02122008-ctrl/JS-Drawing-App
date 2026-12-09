@@ -52,10 +52,20 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 ```
 My Drawing Application:
 ```
+Color:
+<input type="color" id="color" value="#000000">
 
+Brush Size:
+<input type="range" id="size" min="1" max="30" value="5">
+
+<button onclick="erase()">Eraser</button>
+<button onclick="clearCanvas()">Clear</button>
+```
 
 
 ## OUTPUT
+<img width="1037" height="702" alt="Screenshot 2026-12-09 182822" src="https://github.com/user-attachments/assets/2970570a-a8c3-4a64-9f8a-af427ecd476d" />
+
 
 
 
