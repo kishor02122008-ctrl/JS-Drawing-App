@@ -22,6 +22,36 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background-color: lightblue;
+    }
+
+    h1 {
+        color: darkblue;
+    }
+
+    .tools {
+        margin: 20px;
+    }
+
+    canvas {
+        background-color: white;
+        border: 2px solid black;
+        cursor: crosshair;
+    }
+
+    button, input {
+        margin: 5px;
+        padding: 8px;
+    }
+</style>
+```
+My Drawing Application:
+```
 
 
 
